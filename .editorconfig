@@ -1,0 +1,4 @@
+[*.sh]
+
+ident_style = space
+ident_size = 4
