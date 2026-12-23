@@ -9,7 +9,7 @@ Dotfiles will be links to the files in this repository, so moving the directory 
 
 ## Decision
 
-The repository will be cloned inside `$HOME/local/src/computer-setup` to keep the home directory clean.
+The repository will be cloned inside `$HOME/.local/src/computer-setup` to keep the home directory clean.
 
 ## Alternatives considered
 
