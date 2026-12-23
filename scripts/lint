@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+#
+# Run shellcheck and shfmt on every shell script in the repository.
 
 set -euo pipefail
 
