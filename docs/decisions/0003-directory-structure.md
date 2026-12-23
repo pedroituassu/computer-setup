@@ -5,19 +5,20 @@
 
 ## Context
 
-I needed to define how the project's structure would be like.
+Defining how the project's structure should be like helps in developing and keeping the project organized from the very start.
 
 ## Decision
 
 The project will be organized by layers:
 
 - `docs/`: project documentation;
+- `scripts/`: project development scripts;
 - `install/`: archinstall script and guide;
-- `packages/`: things related to metapackages and list of packages used in the setup;
-- `dotfiles/`: dotfiles of the used apps;
-- `system/`: system settings;
-- `packaging/`: things related to packaging the setup;
+- `packages/`: source of truth of packages to install
+- `dotfiles/`: dotfiles for configs;
+- `system/`: system settings outside of `$HOME`;
 - `lib/`: common bash scripts.
+- `packaging/`: things related to packaging the setup;
 
 ## Alternatives considered
 

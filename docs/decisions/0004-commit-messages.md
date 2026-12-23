@@ -1,11 +1,11 @@
-# 0003. Commit messages
+# 4. Commit messages
 
 - Status: Accepted
 - Date: 2026-12-21
 
 ## Context
 
-I needed a standard to commit messages.
+A standard to commit messages is important to keep a clean track of the changes and better organization of the repository.
 
 ## Decision
 
