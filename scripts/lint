@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+
+set -euo pipefail
+
+repo_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")/.." && pwd)"
+cd -- "$repo_root"
+
+mapfile -t files < <(shfmt -f .)
+
+if ((${#files[@]} == 0)); then
+    echo "No shell files found."
+    exit 0
+fi
+
+status=0
+shellcheck -- "${files[@]}" || status=1
+shfmt -d -- "${files[@]}" || status=1
+exit "$status"
