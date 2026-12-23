@@ -28,6 +28,5 @@ computer-setup/
 Linting and formatting are done through `scripts/lint`. To run it:
 
 ```sh
-chmod +x scripts/lint
 scripts/lint
 ```
